@@ -76,10 +76,19 @@ Developed a payment integrator centralizing PagSeguro, PayPal, and the internal 
 
 ## 📊 GitHub Stats
 
+<p align="center">
+  <sub>All cards below reflect <strong>public repositories only</strong> — private work is not included.</sub>
+</p>
+
 <div align="center">
-  <a href="https://github.com/glenerpizzolato" target="_blank">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=glenerpizzolato&theme=dark" alt="Top Languages" />
-  </a>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=glenerpizzolato&theme=dark" alt="GitHub Profile Details" />
+</div>
+
+<br>
+
+<div align="center">
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=glenerpizzolato&theme=dark" alt="Top Languages by Commit" />
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=glenerpizzolato&theme=dark&utcOffset=-3" alt="Productive Time" />
 </div>
 
 <br>
