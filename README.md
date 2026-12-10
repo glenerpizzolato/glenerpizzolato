@@ -78,7 +78,7 @@ Developed a payment integrator centralizing PagSeguro, PayPal, and the internal 
 
 <div align="center">
   <a href="https://github.com/glenerpizzolato" target="_blank">
-    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=glenerpizzolato&layout=compact&langs_count=8&theme=dark" alt="Top Languages" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=glenerpizzolato&theme=dark" alt="Top Languages" />
   </a>
 </div>
 
