@@ -1,51 +1,84 @@
-<h2 align="center">🚀 Who is Glener?</h2>
+<h1 align="center">Glener Lanes Pizzolato</h1>
 
 <p align="center">
-  <strong>Back-End Software Engineer</strong> focused on AI-driven systems, microservices, scalable API development (REST/gRPC), Google Cloud Platform (GCP), and automation pipelines.
-  I aim to build high-performance, maintainable software with strong DevOps practices and observability, specialized in systems design, multi-agent orchestration, and AI-powered chatbots for business automation.
+  <strong>Back-End Software Engineer</strong><br>
+  AI-driven systems · Microservices · Scalable APIs (REST/gRPC) · Google Cloud Platform
 </p>
 
-<hr>
-
-### 🛠️ Tech Stack & Expertise
-
-- 💻 **Languages & Frameworks:** TypeScript, JavaScript (Node.js, Bun, Fastify, NestJS, Express), Go, Python, PHP, Java. _Familiar with React, C#, C/C++, Rust._
-- ☁️ **Cloud & DevOps:** Google Cloud (GKE, Cloud Run, Pub/Sub, Datastore, Cloud Tasks, Scheduler), Docker, Kubernetes, Terraform, Grafana, CI/CD, ConfigCat (Feature Flags), Git (Git Flow, Trunk-Based, One Flow).
-- 🗄️ **Databases:** PostgreSQL, MySQL, MongoDB, Firestore.
-- 📐 **Architecture & Patterns:** Domain-Driven Design (DDD), Clean Architecture, SOLID, Clean Code.
-- 🧪 **Testing:** Unit, Integration, and E2E (Vitest, Jest, Supertest, Mockito).
-
----
-
-### 🚀 Deployed Applications
-
-- 🔗 **[rotating-pairs.online](https://rotating-pairs.online)**: Generate random pairs without repetition for Pair Programming/Round-Robin Pairing.
-
----
-
-### 📬 Connect with Me
-
-<div align="center">
+<p align="center">
   <a href="https://www.linkedin.com/in/glenerpizzolato" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=LinkedIn&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;
   <a href="mailto:glenerpizzolato@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/glenerpizzolato?tab=repositories" title="Show Repositories" target="_blank">
-    <img src="https://img.shields.io/badge/Show_Repositories-🔎_Search-282828?style=for-the-badge" alt="Show Repositories" />
+  &nbsp;
+  <a href="https://github.com/glenerpizzolato?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/Repositories-282828?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
-</div>
+</p>
 
 ---
 
-### 📊 Github Stats
+## 👋 About Me
+
+I build **secure, high-performance back-end systems** — from API and system design to multi-agent orchestration and AI-powered chatbots for business automation. My work spans **TypeScript, Go, Python, and Java**, running on **Google Cloud Platform** with strong DevOps and observability practices.
+
+- 🎓 **MSc in Software Engineering** — Federal University of Pampa (UNIPAMPA), 2024–2026
+- 🔬 **Research:** Pix payment security, high-performance computing, and parallel simulation
+- 🌱 **Exploring:** multi-agent systems, LLM-powered automation, and secure API design
+
+---
+
+## 💼 Experience
+
+**Back-End Software Engineer** · Contabilizei · `2024 – Present`
+Built an AI-powered support quality monitoring system (700 → 40,000 evaluations/month), automated reply dispatch and opportunity detection with ADK, international tax invoicing via WhatsApp, and Zendesk/HubSpot integrations.
+
+**Systems Developer** · UNISC · `2022 – 2024`
+Developed a payment integrator centralizing PagSeguro, PayPal, and the internal ERP; enhanced academic ERP modules; maintained a Take Blip chatbot and built weather-station and legal-aid systems.
+
+---
+
+## 🛠️ Tech Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages & Frameworks** | TypeScript, JavaScript (Node.js, Bun, Fastify, NestJS, Express), Go, Python, PHP, Java · *Familiar with React, C#, C/C++, Rust* |
+| **Cloud & DevOps** | Google Cloud (GKE, Cloud Run, Pub/Sub, Datastore, Cloud Tasks, Scheduler), Docker, Kubernetes, Terraform, Grafana, CI/CD, ConfigCat (Feature Flags), Git (Git Flow, Trunk-Based, One Flow) |
+| **Databases** | PostgreSQL, MySQL, MongoDB, Firestore |
+| **Architecture & Patterns** | Domain-Driven Design (DDD), Clean Architecture, SOLID, Clean Code |
+| **Testing** | Unit, Integration & E2E (Vitest, Jest, Supertest, Mockito) |
+| **AI & Automation** | Multi-agent orchestration, ADK, LLM-powered chatbots, prompt and flow design |
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does |
+| :--- | :--- |
+| **[Jogo Marcado](https://jogo-marcado.online)** | Automatically adds football (soccer) and NBA matches to your Google Calendar. |
+| **[Riffo](https://music.glener.dev)** | Music study organizer with spaced-repetition reinforcement and automated setlist generation. |
+| **[Rotating Pairs](https://rotating-pairs.glener.dev)** | Generates unique pair combinations without repetition — built for pair programming and rotating sprint pairs. |
+| **[Tenteador](https://tenteador.glener.dev)** | Digital scorekeeper for Truco Gaudério. |
+
+---
+
+## 📄 Research & Publications
+
+- **A Taxonomy of Pix Fraud in Brazil: Attack Methodologies, AI-Driven Amplification, and Defensive Strategies** — arXiv, Nov 2025 · [Read](https://arxiv.org/abs/2511.20902)
+- **Mapping and Analysis of Fraud Methodologies Applied to Pix in Brazil** — WRSeg, Dec 2025 · [Read](https://sol.sbc.org.br/index.php/errc/article/view/39199)
+- **Contributions to Accelerating a Numerical Simulation of Free Flow Parallel to a Porous Plane** — PDP 2025 · [DOI](https://doi.org/10.1109/PDP66500.2025.00038)
+- **Earlier work on parallel computing:** [CARLA 2022](https://doi.org/10.5281/zenodo.7468579) · [ERAD 2022](https://doi.org/10.5753/eradrs.2022.19146) · [WSCAD 2021](https://doi.org/10.5753/wscad.2021.1)
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
   <a href="https://github.com/glenerpizzolato" target="_blank">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=glenerpizzolato&layout=compact&langs_count=7&theme=dark" alt="Top Languages" />
+    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=glenerpizzolato&layout=compact&langs_count=8&theme=dark" alt="Top Languages" />
   </a>
 </div>
 
