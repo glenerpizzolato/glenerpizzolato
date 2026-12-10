@@ -1,7 +1,7 @@
 <h1 align="center">Glener Lanes Pizzolato</h1>
 
 <p align="center">
-  <strong>Back-End Software Engineer</strong><br>
+  <strong>Software Engineer</strong><br>
   AI-driven systems · Microservices · Scalable APIs (REST/gRPC) · Google Cloud Platform
 </p>
 
